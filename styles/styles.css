@@ -1,0 +1,241 @@
+/************* your name: [Megan]
+
+INSTRUCTIONS:
+Comments starting with TO-DO have been included in this file to describe the needed styling: please translate these to the appropriate CSS declarations. 
+
+Comments starting with TO-DO may be left in for reference or removed entirely: all other comments should be left as-is for ease of review.
+
+You are discouraged from changing any provided CSS.
+
+***** colour palette: *****
+- mustard yellow (used for header, footer, and buttons): #E5AF42
+- cornflower blue (used for hover states): #4278e5
+
+*/
+
+
+/************* site defaults *************/
+body {
+    width: 950px;
+    margin: 0 auto;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+}
+
+.flex {
+    display: flex;
+}
+
+
+/************* site-wide text styling *************/
+
+h1 {
+    font-size: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.large-text {
+    font-size: 24px;
+}
+
+.fake-button {
+    background-color: #E5AF42;
+    text-align: center;
+    line-height: 3;
+    border: 1px solid black;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+main a:hover,
+footer a:hover {
+    text-decoration: underline;
+}
+
+.fake-button:hover,
+.blue-hover:hover {
+    text-decoration: underline;
+    background-color: #4278e5;
+    color: white;
+    cursor: pointer;
+}
+
+
+/************* header/footer styling *************/
+
+header,
+footer {
+    background-color: #E5AF42;
+}
+
+header {
+    height: 150px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    margin: 25px 0 25px 25px;
+}
+
+main {
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+footer {
+    height: 60px;
+    font-weight: 200;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/************* index page *************/
+
+.index .flex:first-of-type {
+    justify-content: space-between;
+}
+
+.index .about-us {
+    flex: 1;
+    margin-right: 25px;
+}
+
+.index .flex:first-of-type img {
+    width: 300px;
+    height: auto;
+    margin-bottom: 50px;
+    align-self: flex-start;
+}
+
+.index h2 {
+    line-height: 36px;
+}
+
+.index p {
+    margin-bottom: 12px;
+}
+
+.index .fake-button {
+    width: 250px;
+}
+
+.index .flex:last-of-type {
+    justify-content: center;
+    gap: 150px;
+}
+
+
+/************* bookings page *************/
+
+.booking-page {
+    width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+}
+
+.day-selector.flex {
+    display: flex;
+    justify-content: center; /* or space-between / gap */
+    align-items: center;
+    gap: 12px; /* adjust to match your design */
+}
+
+.day-selector li {
+    flex: 1; /* makes all 5 day boxes equal width */
+    text-align: center;
+    margin: 20px 0 25px; 
+}
+
+.booking-page li {
+    width: 60px;
+    margin-right: 20px;
+    border: 1px solid black;
+}
+
+.booking-page li:last-child {
+    margin-right: 0;
+}
+
+.small-button {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.top-margin {
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+#clear-button {
+    width: 200px;
+    margin: 0 auto;
+}
+
+.clicked {
+    background-color: #E5AF42;
+}
+
+
+/************* contact page *************/
+
+.contact {
+    height: 420px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact .flex {
+    justify-content: center;
+    gap: 24px;
+}
+
+.contact label {
+    width: 150px;
+    text-align: right;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 24px;
+    font-size: 16px;
+    border: 1px solid black;
+    margin-bottom: 24px;
+}
+
+.contact input,
+.contact textarea {
+    width: 300px;
+}
+
+.contact textarea {
+    height: 150px;
+}
+
+.contact button {
+    width: 304px;
+    margin-left: 174px;
+}
